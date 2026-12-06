@@ -1,4 +1,4 @@
-Repper public pages — publication approved; deployment verification pending
+Repper public pages — published and HTTPS verified
 Prepared: 2026-12-06
 
 Files:
@@ -7,7 +7,7 @@ repper/support.html — help, purchase restoration and contact
 repper/privacy.html — app/privacy policy
 repper/style.css — local shared stylesheet, no external fonts/scripts/analytics
 
-Approved public URLs (verify deployment before App Store registration):
+Published public URLs (HTTPS 200 verified 2026-12-06):
 https://rym903.github.io/repper/
 https://rym903.github.io/repper/support.html
 https://rym903.github.io/repper/privacy.html
@@ -38,4 +38,4 @@ Local server: 127.0.0.1:3002, isolated Chrome debugging: 9224.
 All three pages checked at viewport widths 320, 390 and 1440. No horizontal overflow; one h1 per page; navigation targets at least44px tall. Local relative links and anchors checked separately.
 Screenshots and measured page results: ../Verification/repper-*-mobile.png, ../Verification/repper-index-desktop.png, ../Verification/page-checks.json.
 Browser connector profile was busy; an isolated headless Chrome instance was used instead. Existing user tabs were not modified.
-Publication was explicitly approved by the user on 2026-12-06. Deployment and HTTPS availability must be verified below. Passing UI checks is not an approval of legal compliance or App Store submission.
+Publication was explicitly approved by the user on 2026-12-06. GitHub Pages deployment d8346492ef81be0a215d367c4725f0d3120f22b8 completed successfully (status built). All three approved URLs and /app-ads.txt returned HTTPS 200, and their response bodies matched the local files byte-for-byte. The approved HTML bodies were not changed during publication. Existing /app-ads.txt remained unchanged. Passing UI checks is not an approval of legal compliance or App Store submission.
