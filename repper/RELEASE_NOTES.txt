@@ -1,4 +1,4 @@
-Repper public pages — unpublished release candidate
+Repper public pages — publication approved; deployment verification pending
 Prepared: 2026-12-06
 
 Files:
@@ -7,7 +7,7 @@ repper/support.html — help, purchase restoration and contact
 repper/privacy.html — app/privacy policy
 repper/style.css — local shared stylesheet, no external fonts/scripts/analytics
 
-Candidate public URLs (not published by this change):
+Approved public URLs (verify deployment before App Store registration):
 https://rym903.github.io/repper/
 https://rym903.github.io/repper/support.html
 https://rym903.github.io/repper/privacy.html
@@ -22,7 +22,7 @@ Implementation alignment required before publication:
 3. Confirm the actual tracking behavior and required App Tracking Transparency declarations. Non-personalized advertising alone is not evidence of no tracking. The current policy respects Apple permission rules without promising an unverified blanket exemption.
 4. Confirm optional Watch workout writing and local/paired-device storage remain the actual behavior. No external account or general cloud-sync service is described.
 5. Confirm final privacy labels, shipped privacy manifests and Google SDK disclosures match the policy. AdMob is not Firebase Analytics; RevenueCat is not used.
-6. Review the operator/contact information and policy text with the user before public legal-page publishing. Do not merge/push the production main branch automatically.
+6. The user approved publishing the reviewed page bodies on 2026-12-06, including operator Repper運営 and rym903.contact@gmail.com. Production publication is authorized; the approved page bodies are unchanged.
 7. After approved publication, verify all three HTTPS URLs return 200. Only then register them in app.json/App Store Connect. The overview is the Marketing URL; support/privacy have separate fields.
 8. Keep existing root /app-ads.txt unchanged. Same AdMob publisher account may share that file; verify the Repper app separately in AdMob after store linking.
 
@@ -38,4 +38,4 @@ Local server: 127.0.0.1:3002, isolated Chrome debugging: 9224.
 All three pages checked at viewport widths 320, 390 and 1440. No horizontal overflow; one h1 per page; navigation targets at least44px tall. Local relative links and anchors checked separately.
 Screenshots and measured page results: ../Verification/repper-*-mobile.png, ../Verification/repper-index-desktop.png, ../Verification/page-checks.json.
 Browser connector profile was busy; an isolated headless Chrome instance was used instead. Existing user tabs were not modified.
-The pages and source have not been published. Passing these checks is not an approval of legal compliance or App Store submission.
+Publication was explicitly approved by the user on 2026-12-06. Deployment and HTTPS availability must be verified below. Passing UI checks is not an approval of legal compliance or App Store submission.
