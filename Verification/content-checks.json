@@ -1,0 +1,28 @@
+{
+  "pages": 3,
+  "local_links_and_anchors": 35,
+  "duplicate_ids": false,
+  "external_scripts": false,
+  "contrast_pairs": [
+    {
+      "foreground": "#bdc7bc",
+      "background": "#1b241e",
+      "ratio": 9.15
+    },
+    {
+      "foreground": "#f7faf6",
+      "background": "#0e1511",
+      "ratio": 17.6
+    },
+    {
+      "foreground": "#c7fa63",
+      "background": "#0e1511",
+      "ratio": 15.24
+    },
+    {
+      "foreground": "#142006",
+      "background": "#c7fa63",
+      "ratio": 13.95
+    }
+  ]
+}

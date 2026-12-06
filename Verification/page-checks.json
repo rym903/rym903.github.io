@@ -1,0 +1,188 @@
+[
+  {
+    "name": "mobile",
+    "page": "index.html",
+    "title": "Repper — 自分のメニューで、次のセットへ",
+    "width": 390,
+    "scrollWidth": 390,
+    "headings": [
+      "自分のメニューで、迷わず次のセットへ。"
+    ],
+    "email": [],
+    "minNavTarget": [
+      44,
+      44,
+      44
+    ],
+    "externalAssets": [
+      "http://127.0.0.1:3002/repper/style.css"
+    ]
+  },
+  {
+    "name": "mobile",
+    "page": "support.html",
+    "title": "サポート — Repper",
+    "width": 390,
+    "scrollWidth": 390,
+    "headings": [
+      "使い方と、お困りのときに。"
+    ],
+    "email": [
+      "mailto:rym903.contact@gmail.com?subject=Repper%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B"
+    ],
+    "minNavTarget": [
+      44,
+      44,
+      44
+    ],
+    "externalAssets": [
+      "http://127.0.0.1:3002/repper/style.css"
+    ]
+  },
+  {
+    "name": "mobile",
+    "page": "privacy.html",
+    "title": "プライバシーポリシー — Repper",
+    "width": 390,
+    "scrollWidth": 390,
+    "headings": [
+      "プライバシーポリシー"
+    ],
+    "email": [
+      "mailto:rym903.contact@gmail.com",
+      "mailto:rym903.contact@gmail.com"
+    ],
+    "minNavTarget": [
+      44,
+      44,
+      44
+    ],
+    "externalAssets": [
+      "http://127.0.0.1:3002/repper/style.css"
+    ]
+  },
+  {
+    "name": "small",
+    "page": "index.html",
+    "title": "Repper — 自分のメニューで、次のセットへ",
+    "width": 320,
+    "scrollWidth": 320,
+    "headings": [
+      "自分のメニューで、迷わず次のセットへ。"
+    ],
+    "email": [],
+    "minNavTarget": [
+      44,
+      44,
+      44
+    ],
+    "externalAssets": [
+      "http://127.0.0.1:3002/repper/style.css"
+    ]
+  },
+  {
+    "name": "small",
+    "page": "support.html",
+    "title": "サポート — Repper",
+    "width": 320,
+    "scrollWidth": 320,
+    "headings": [
+      "使い方と、お困りのときに。"
+    ],
+    "email": [
+      "mailto:rym903.contact@gmail.com?subject=Repper%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B"
+    ],
+    "minNavTarget": [
+      44,
+      44,
+      44
+    ],
+    "externalAssets": [
+      "http://127.0.0.1:3002/repper/style.css"
+    ]
+  },
+  {
+    "name": "small",
+    "page": "privacy.html",
+    "title": "プライバシーポリシー — Repper",
+    "width": 320,
+    "scrollWidth": 320,
+    "headings": [
+      "プライバシーポリシー"
+    ],
+    "email": [
+      "mailto:rym903.contact@gmail.com",
+      "mailto:rym903.contact@gmail.com"
+    ],
+    "minNavTarget": [
+      44,
+      44,
+      44
+    ],
+    "externalAssets": [
+      "http://127.0.0.1:3002/repper/style.css"
+    ]
+  },
+  {
+    "name": "desktop",
+    "page": "index.html",
+    "title": "Repper — 自分のメニューで、次のセットへ",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "headings": [
+      "自分のメニューで、迷わず次のセットへ。"
+    ],
+    "email": [],
+    "minNavTarget": [
+      44,
+      44,
+      44
+    ],
+    "externalAssets": [
+      "http://127.0.0.1:3002/repper/style.css"
+    ]
+  },
+  {
+    "name": "desktop",
+    "page": "support.html",
+    "title": "サポート — Repper",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "headings": [
+      "使い方と、お困りのときに。"
+    ],
+    "email": [
+      "mailto:rym903.contact@gmail.com?subject=Repper%20%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B"
+    ],
+    "minNavTarget": [
+      44,
+      44,
+      44
+    ],
+    "externalAssets": [
+      "http://127.0.0.1:3002/repper/style.css"
+    ]
+  },
+  {
+    "name": "desktop",
+    "page": "privacy.html",
+    "title": "プライバシーポリシー — Repper",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "headings": [
+      "プライバシーポリシー"
+    ],
+    "email": [
+      "mailto:rym903.contact@gmail.com",
+      "mailto:rym903.contact@gmail.com"
+    ],
+    "minNavTarget": [
+      44,
+      44,
+      44
+    ],
+    "externalAssets": [
+      "http://127.0.0.1:3002/repper/style.css"
+    ]
+  }
+]
